@@ -1,3 +1,0 @@
-Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
-Get Single Post API,50,81,33,763,114.56,0.000%,10.72501,13.85,1.47,1322.8
-TOTAL,50,81,33,763,114.56,0.000%,10.72501,13.85,1.47,1322.8
